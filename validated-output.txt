@@ -1,0 +1,38 @@
+$ vitest run --reporter=verbose
+
+ RUN  v5.1.0 <validation-workspace>/reproductions/06-query-embedding-input-limit
+
+stdout | repro.test.ts > keeps semantic recall query embeddings within the embedder declared input limit
+{"declaredMaxInputTokens":512,"tokenizer":"cl100k_base","tokenBatches":[[256,256,256,256,176],[2],[801]],"resolvedMessageChunkCeilingChars":1536,"storedEmbeddingInputLengths":[[1535,1535,1535,1535,1055]],"storedVectorRows":5,"shortQueryEmbeddingInputLengths":[[11]],"shortQueryRecallCount":1,"queryEmbeddingInputLengths":[[4800]],"queryError":"input tokens 801 exceeds declared maxInputTokens 512"}
+
+ × repro.test.ts > keeps semantic recall query embeddings within the embedder declared input limit 399ms
+   → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  repro.test.ts > keeps semantic recall query embeddings within the embedder declared input limit
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ repro.test.ts:98:73
+     96|     expect(observed.shortQueryEmbeddingInputLengths.flat().every(lengt…
+     97|     expect(observed.shortQueryRecallCount).toBe(1);
+     98|     expect(observed.tokenBatches.flat().every(tokens => tokens <= 512)…
+       |                                                                         ^
+     99|     expect(observed.queryError).toBeNull();
+    100|   } finally {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  17:24:06
+   Duration  1.65s (import 66%, tests 28%, transform 6%, worker 1%)
+
+[ELIFECYCLE] Test failed. See above for more details.

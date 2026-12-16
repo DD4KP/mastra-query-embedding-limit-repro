@@ -1,0 +1,6 @@
+autoInstallPeers: true
+minimumReleaseAgeExclude:
+  - '@mastra/core@1.89.0'
+  - '@mastra/memory@1.44.0'
+  - '@mastra/lance@1.6.4'
+  - '@mastra/schema-compat@1.4.3'

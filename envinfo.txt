@@ -1,0 +1,22 @@
+$ envinfo --system --browsers --binaries --npmPackages --npmGlobalPackages
+
+  System:
+    OS: Linux 6.8 Ubuntu 22.04.5 LTS 22.04.5 LTS (Jammy Jellyfish)
+    CPU: (64) x64 AMD Ryzen Threadripper PRO 5975WX 32-Cores
+    Memory: 213.58 GB / 251.53 GB
+    Container: Yes
+    Shell: 5.1.16 - /bin/bash
+  Binaries:
+    Node: 22.19.0 - <validation-workspace>/toolchain/node_modules/node-linux-x64/bin/node
+    npm: 10.9.3 - <validation-workspace>/toolchain/node_modules/.bin/npm
+    pnpm: 11.21.0 - <validation-workspace>/toolchain/node_modules/.bin/pnpm
+    Watchman: 4.9.0 - /usr/bin/watchman
+  npmPackages:
+    @mastra/core: 1.89.0 => 1.89.0 
+    @mastra/lance: 1.6.4 => 1.6.4 
+    @mastra/memory: 1.44.0 => 1.44.0 
+    envinfo: 7.21.0 => 7.21.0 
+    js-tiktoken: 1.0.21 => 1.0.21 
+    vitest: 5.1.0 => 5.1.0 
+    zod: 4.6.7 => 4.6.7 
+

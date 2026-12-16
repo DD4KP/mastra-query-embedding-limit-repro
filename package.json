@@ -1,0 +1,25 @@
+{
+  "name": "mastra-repro-06-query-embedding-input-limit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "packageManager": "pnpm@11.21.0",
+  "scripts": {
+    "test": "vitest run --reporter=verbose",
+    "envinfo": "envinfo --system --browsers --binaries --npmPackages --npmGlobalPackages"
+  },
+  "dependencies": {
+    "@mastra/core": "1.89.0",
+    "zod": "4.6.7",
+    "@mastra/memory": "1.44.0",
+    "@mastra/lance": "1.6.4",
+    "js-tiktoken": "1.0.21"
+  },
+  "devDependencies": {
+    "envinfo": "7.21.0",
+    "vitest": "5.1.0"
+  }
+}
